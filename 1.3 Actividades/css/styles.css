@@ -1,0 +1,44 @@
+/* Estilos personalizados para el laboratorio */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #e7f1ff;
+    color: #0c63e4;
+}
+
+.list-group-item.active {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+/* Estilos responsivos adicionales */
+@media (max-width: 768px) {
+    .display-4 {
+        font-size: 2rem;
+    }
+    
+    .carousel-item img {
+        height: 250px;
+    }
+}

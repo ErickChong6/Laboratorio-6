@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Components - Página 3</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Mi Sitio Web</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pagina1.html">Página 1</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pagina2.html">Página 2</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="pagina3.html">Página 3</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <h1 class="text-center mb-4">Componentes de Bootstrap</h1>
+
+        <!-- Componente Bootstrap: Alert -->
+        <div class="alert alert-info alert-dismissible fade show" role="alert">
+            <strong>¡Bienvenido a la página de componentes!</strong> Explora los diferentes componentes de Bootstrap que hemos implementado.
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+
+        <div class="row">
+            <div class="col-md-8">
+                <h3>Explorando Bootstrap 5</h3>
+                <p>Bootstrap es uno de los frameworks de CSS más populares del mundo. Con Bootstrap 5, se han introducido mejoras significativas como la eliminación de la dependencia de jQuery, mejor soporte para componentes y un sistema de grid más flexible.</p>
+                
+                <p>El sistema de grid de Bootstrap es fundamental para crear diseños responsivos. Con 12 columnas y breakpoints para diferentes tamaños de pantalla, los desarrolladores pueden crear layouts complejos que se adaptan perfectamente a dispositivos móviles.</p>
+                
+                <img src="images/bootstrap-components.jpg" class="img-fluid rounded shadow mb-3" alt="Componentes de Bootstrap">
+                
+                <p>Los componentes preconstruidos de Bootstrap, como navbars, cards, modals y carousels, aceleran significativamente el proceso de desarrollo. Sin embargo, lo más valioso es que estos componentes son altamente personalizables.</p>
+            </div>
+            
+            <div class="col-md-4">
+                <!-- Componente Bootstrap: List group -->
+                <div class="list-group mb-4">
+                    <a href="#" class="list-group-item list-group-item-action active">Componentes Principales</a>
+                    <a href="#" class="list-group-item list-group-item-action">Sistema de Grid</a>
+                    <a href="#" class="list-group-item list-group-item-action">Componentes de Navegación</a>
+                    <a href="#" class="list-group-item list-group-item-action">Componentes de Contenido</a>
+                    <a href="#" class="list-group-item list-group-item-action">Utilidades</a>
+                </div>
+
+                <img src="images/bootstrap-responsive.jpg" class="img-fluid rounded mb-3" alt="Diseño Responsive">
+                
+                <img src="images/bootstrap-logo.jpg" class="img-fluid rounded" alt="Logo de Bootstrap">
+            </div>
+        </div>
+
+        <!-- Componente Bootstrap: Badges -->
+        <div class="mt-5">
+            <h4>Características de Bootstrap <span class="badge bg-primary">Nuevo</span></h4>
+            <p>Bootstrap incluye características avanzadas como: 
+                <span class="badge bg-success">Responsive</span>
+                <span class="badge bg-info">Accesible</span>
+                <span class="badge bg-warning">Personalizable</span>
+                <span class="badge bg-danger">Rápido</span>
+            </p>
+        </div>
+
+        <!-- Párrafos adicionales -->
+        <div class="row mt-4">
+            <div class="col-12">
+                <h5>Ventajas del Uso de Bootstrap</h5>
+                <p>Una de las mayores ventajas de Bootstrap es su consistencia visual. Al utilizar componentes estandarizados, se asegura que la aplicación mantenga una apariencia coherente en todas sus páginas y componentes.</p>
+                
+                <p>La documentación de Bootstrap es excepcionalmente completa y clara. Cada componente viene con ejemplos de código, explicaciones detalladas y mejores prácticas. Esta documentación facilita el aprendizaje para desarrolladores.</p>
+                
+                <p>La comunidad alrededor de Bootstrap es enorme y activa. Esto significa que hay una gran cantidad de recursos adicionales disponibles, como temas premium, plugins de terceros y soluciones a problemas comunes.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
